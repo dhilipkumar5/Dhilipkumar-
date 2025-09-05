@@ -1,0 +1,230 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+  <meta charset="utf-8" />  
+  <meta name="viewport" content="width=device-width,initial-scale=1" />  
+  <title>DHILIPKUMAR S — Profile</title>  
+  <style>  
+    :root{  
+      --bg: #0f172a;  
+      --card: #0b1220;  
+      --accent: #4f46e5;  
+      --muted: #94a3b8;  
+      --glass: rgba(255,255,255,0.03);  
+      --success: #8ef0b6;  
+    }  
+    *{box-sizing:border-box}  
+    body{  
+      margin:0;  
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;  
+      background: linear-gradient(180deg,#071034 0%, #07142a 100%);  
+      color:#e6eef8;  
+      min-height:100vh;  
+      display:flex;  
+      align-items:center;  
+      justify-content:center;  
+      padding:24px;  
+    }  .card{  
+  width:100%;  
+  max-width:920px;  
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));  
+  border-radius:12px;  
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);  
+  overflow:hidden;  
+  display:grid;  
+  grid-template-columns: 300px 1fr;  
+  gap:0;  
+}  
+
+.left{  
+  padding:28px;  
+  display:flex;  
+  flex-direction:column;  
+  gap:18px;  
+  align-items:center;  
+  background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));  
+}  
+
+.avatar{  
+  width:220px;  
+  height:220px;  
+  border-radius:14px;  
+  overflow:hidden;  
+  border:4px solid rgba(255,255,255,0.04);  
+  background: #111;  
+  display:flex;  
+  align-items:center;  
+  justify-content:center;  
+}  
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}  
+
+h1{margin:0;font-size:22px;letter-spacing:0.4px}  
+.role{color:var(--muted);font-size:13px;margin-top:4px}  
+
+.contact{  
+  width:100%;  
+  margin-top:8px;  
+  font-size:13px;  
+  color:var(--muted);  
+  display:flex;  
+  flex-direction:column;  
+  gap:6px;  
+  align-items:center;  
+}  
+.contact a{color:var(--accent);text-decoration:none;font-weight:600}  
+
+.right{  
+  padding:28px;  
+  display:flex;  
+  flex-direction:column;  
+  gap:18px;  
+}  
+
+.section-title{  
+  font-size:14px;  
+  font-weight:700;  
+  margin-bottom:6px;  
+}  
+
+.bio{  
+  font-size:14px;  
+  color:#dce9ff;  
+  line-height:1.5;  
+}  
+
+.skills{  
+  display:flex;  
+  flex-direction:column;  
+  gap:12px;  
+}  
+
+.skill{  
+  display:flex;  
+  align-items:center;  
+  gap:12px;  
+}  
+
+.skill-name{width:100px;font-size:13px;color:var(--muted)}  
+.bar{  
+  flex:1;  
+  height:12px;  
+  background:rgba(255,255,255,0.04);  
+  border-radius:12px;  
+  overflow:hidden;  
+  position:relative;  
+}  
+.bar > i{  
+  display:block;  
+  height:100%;  
+  width:0%;  
+  background:linear-gradient(90deg,var(--accent), #2dd4bf);  
+  border-radius:12px;  
+  transition:width 900ms cubic-bezier(.2,.9,.2,1);  
+}  
+.skill-level{width:48px;text-align:right;font-size:12px;color:var(--muted)}  
+
+.projects{  
+  display:grid;  
+  grid-template-columns:1fr 1fr;  
+  gap:12px;  
+}  
+.proj{  
+  background:var(--glass);  
+  padding:10px;  
+  border-radius:8px;  
+  font-size:13px;  
+  color:var(--muted);  
+}  
+
+.footer{  
+  margin-top:auto;  
+  font-size:12px;  
+  color:var(--muted);  
+}  
+
+@media (max-width:860px){  
+  .card{grid-template-columns:1fr;max-width:640px}  
+  .avatar{width:160px;height:160px}  
+  .projects{grid-template-columns:1fr}  
+}
+
+  </style>  
+</head>  
+<body>  
+  <div class="card" role="main" aria-label="Profile card for Dhilipkumar S">  
+    <div class="left">  
+      <div class="avatar" title="Profile photo">  
+        <!-- Put your profile photo in the same folder and name it profile.jpg -->  
+        <img src="profile.jpg" alt="Dhilipkumar S — profile photo" https://photos.app.goo.gl/gjkYFX3hTpgnq3YA6'">  
+      </div>  <div style="text-align:center">  
+    <h1>DHILIPKUMAR S</h1>  
+    <div class="role">Student / Developer</div>  
+  </div>  
+
+  <div class="contact" aria-label="Contact information">  
+    <div>Email: <a href="mailto:dhilipkumarcs007@gmail.com">dhilipkumarcs007@gmail.com</a></div>  
+    <div>Phone: <a href="tel:+919080981806">+91 90809 81806</a></div>  
+  </div>  
+
+  <div class="footer">Portfolio • Online Classes • Projects</div>  
+</div>  
+
+<div class="right">  
+  <div>  
+    <div class="section-title">About</div>  
+    <div class="bio">  
+      Hello — I'm Dhilipkumar. I build small projects and enjoy learning new programming languages and tools. Below are a few skills I use often.  
+    </div>  
+  </div>  
+
+  <div>  
+    <div class="section-title">Skills</div>  
+    <div class="skills" aria-hidden="false">  
+      <div class="skill">  
+        <div class="skill-name">Java</div>  
+        <div class="bar" data-level="85"><i></i></div>  
+        <div class="skill-level">85%</div>  
+      </div>  
+
+      <div class="skill">  
+        <div class="skill-name">C++</div>  
+        <div class="bar" data-level="78"><i></i></div>  
+        <div class="skill-level">78%</div>  
+      </div>  
+
+      <div class="skill">  
+        <div class="skill-name">Python</div>  
+        <div class="bar" data-level="82"><i></i></div>  
+        <div class="skill-level">82%</div>  
+      </div>  
+    </div>  
+  </div>  
+
+  <div>  
+    <div class="section-title">Example Projects</div>  
+    <div class="projects">  
+      <div class="proj"><strong>Project A</strong><br/>Simple console apps in C++ (data structures).</div>  
+      <div class="proj"><strong>Project B</strong><br/>Python scripts for automation and small web scraping.</div>  
+    </div>  
+  </div>  
+
+  <div style="margin-top:6px">  
+    <div class="section-title">Links</div>  
+    <div style="font-size:13px;color:var(--muted)">  
+      • YouTube / Class Link: <a href="https://youtu.be/zVjVqKoS9QU?si=7p6TblrsvX0el_GO" target="_blank" rel="noopener" style="color:var(--accent)">Open class</a>  
+    </div>  
+  </div>  
+</div>
+
+  </div>    <script>  
+    // Animate skill bars based on data-level when page loads  
+    window.addEventListener('load', () => {  
+      const bars = document.querySelectorAll('.bar');  
+      bars.forEach(bar => {  
+        const level = parseInt(bar.getAttribute('data-level')) || 0;  
+        const inner = bar.querySelector('i');  
+        // small delay so animation runs visibly  
+        setTimeout(() => { inner.style.width = Math.min(Math.max(level,0),100) + '%'; }, 200);  
+      });  
+    });  
+  </script>  </body>  
+</html>
